@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nowtap 시간 기록·타임라인 앱 소개와 고객 지원. Nowtap time tracking, timeline, privacy and support.">
+  <meta name="theme-color" content="#10241f">
+  <title>Nowtap · 시간 기록과 타임라인 · Time tracking</title>
+  <style>
+    :root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172e27;background:#f5f7f4;font-synthesis:none}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:#146649;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #167558;outline-offset:5px;border-radius:3px}
+    .wrap{width:min(100% - 40px,1040px);margin:auto}.skip{position:absolute;left:16px;top:-80px;padding:12px;background:white;z-index:2}.skip:focus{top:12px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0}.brand{font-size:27px;font-weight:780;letter-spacing:-1px;color:#172e27;text-decoration:none}.nav{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:14px}
+    .hero{background:#10241f;color:#fff;border-radius:28px;padding:clamp(30px,7vw,70px);margin:12px 0 48px}.eyebrow{font-size:13px;font-weight:650;letter-spacing:.12em;color:#aedbc7;margin:0 0 24px}h1{font-size:clamp(34px,6vw,62px);line-height:1.2;letter-spacing:-.045em;margin:0 0 24px}.hero p:last-child{max-width:700px;color:#d2e3da;line-height:1.85;margin:0;font-size:18px}
+    h2{font-size:29px;letter-spacing:-.03em;line-height:1.35;margin:0 0 16px}h3{font-size:18px;line-height:1.5;margin:0 0 10px}p,li{line-height:1.8}p{color:#425b50;margin:0 0 16px}.intro{max-width:760px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 36px}.card{background:#fff;border:1px solid #dce6de;border-radius:20px;padding:26px}.card p{font-size:15px;margin:0}.number{display:block;color:#527864;font-size:12px;font-weight:700;margin-bottom:22px;letter-spacing:.08em}
+    .notice{border-left:3px solid #579e7f;padding:4px 0 4px 22px;margin:30px 0}.notice p:last-child{margin:0}.links{display:flex;flex-wrap:wrap;gap:12px 24px;margin:24px 0}.links a{font-weight:650}section{scroll-margin-top:28px}.english{border-top:1px solid #d6e2d9;margin-top:50px;padding-top:46px}.support{background:#e7efe8;border-radius:22px;margin:42px 0;padding:30px}.support h2{font-size:24px}.support p:last-child{margin:0}footer{padding:0 0 30px;font-size:13px;color:#52675c}.email{overflow-wrap:anywhere}
+    @media(max-width:700px){header{align-items:flex-start}.nav{justify-content:flex-end;max-width:210px}.cards{grid-template-columns:1fr;gap:12px}.card{padding:23px}.number{margin-bottom:12px}.hero{border-radius:22px;margin-bottom:36px}.hero p:last-child{font-size:16px}.support{padding:24px}.wrap{width:calc(100% - 32px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기 / Skip to content</a>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#main" aria-label="Nowtap 홈">Nowtap</a>
+      <nav class="nav" aria-label="페이지 메뉴 / Page navigation">
+        <a href="#ko" lang="ko">한국어</a>
+        <a href="#en" lang="en">English</a>
+        <a href="#support">문의 / Support</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero">
+        <p class="eyebrow">NOWTAP · TIME TRACKING</p>
+        <h1>하루를 기록하고,<br>나의 시간을 이해하세요.</h1>
+        <p>활동을 탭해 시작하고, 일이 바뀌면 전환하세요.<br>타임라인과 통계에서 공부·업무·휴식의 흐름을 돌아볼 수 있습니다.</p>
+      </div>
+
+      <section id="ko" lang="ko" aria-labelledby="ko-title">
+        <h2 id="ko-title">시간 기록을 내 일상에 맞게</h2>
+        <p class="intro">Nowtap은 Android용 시간 기록 앱입니다. 별도의 Nowtap 계정 없이 사용하며, 활동 기록은 기기에 보관합니다. 놓친 시간은 나중에 추가하고, 메모와 태그로 하루의 맥락을 남길 수 있습니다.</p>
+        <div class="cards">
+          <article class="card"><span class="number">01 · 기록</span><h3>활동과 타임라인</h3><p>활동별 시간을 기록하고 수정하세요. 메모, #태그, 집중도와 시간 의도성을 함께 남길 수 있습니다.</p></article>
+          <article class="card"><span class="number">02 · 돌아보기</span><h3>통계와 목표</h3><p>시간의 분포와 생활 패턴을 돌아보세요. 기본 통계와 최대 2개의 활성 목표를 무료로 이용할 수 있습니다.</p></article>
+          <article class="card"><span class="number">03 · 보관</span><h3>백업과 타임북</h3><p>JSON 백업·복원과 CSV 내보내기를 지원합니다. 타임북은 선택한 기록을 PDF 또는 HTML 보고서로 정리합니다.</p></article>
+        </div>
+        <div class="notice">
+          <h3>이용권과 광고 안내</h3>
+          <p>기본 기록·타임라인·백업은 무료입니다. Pro에는 상세 분석, 저장 필터, 무제한 활성 목표와 타임북 PDF·HTML 내보내기가 포함됩니다. 비샘플 완료 기록이 서로 다른 7일 이상 쌓이면 7일 체험을 직접 시작할 수 있으며 자동 결제는 없습니다.</p>
+          <p>광고 포함 버전은 성인 여부와 필요한 개인정보 선택을 확인한 뒤 광고를 요청합니다. 선택형 보상 광고는 안내된 타임북 PDF 한 건에만 적용되며 전체 Pro를 열지 않습니다. 유효한 Pro·체험 이용자에게는 광고를 요청하지 않습니다.</p>
+          <p>구매 연동 버전의 평생 Pro는 Google Play 1회 구매이며 같은 구매 계정으로 복원할 수 있습니다. 이용 가능한 기능·가격·판매 여부는 배포 버전과 국가에 따라 다릅니다. 이 페이지는 정식 출시 완료나 모든 국가의 판매를 알리는 페이지가 아닙니다.</p>
+        </div>
+        <div class="links">
+          <a href="ko-KR/privacy.html" hreflang="ko-KR">개인정보처리방침</a>
+          <a class="email" href="mailto:mvpworld123@gmail.com?subject=Nowtap%20%EB%AC%B8%EC%9D%98">앱 이용·개인정보 문의</a>
+        </div>
+      </section>
+
+      <section id="en" class="english" lang="en" aria-labelledby="en-title">
+        <h2 id="en-title">Understand where your time goes.</h2>
+        <p class="intro">Nowtap is a time-tracking app for Android. Tap an activity to start, switch when it changes, and add missed time later. No separate Nowtap account is required. Your activity records stay on your device.</p>
+        <div class="cards">
+          <article class="card"><span class="number">01 · RECORD</span><h3>Activities and timeline</h3><p>Edit your records and add notes, #tags, focus ratings and time intentions to keep the context of your day.</p></article>
+          <article class="card"><span class="number">02 · REFLECT</span><h3>Statistics and goals</h3><p>Review how you spend your time. Basic statistics and up to two active goals are available for free.</p></article>
+          <article class="card"><span class="number">03 · KEEP</span><h3>Backups and Timebook</h3><p>Export CSV files and back up or restore JSON data. Timebook turns selected records into a PDF or HTML report.</p></article>
+        </div>
+        <div class="notice">
+          <h3>Access, purchases and ads</h3>
+          <p>Basic recording, your timeline and backups are free. Pro includes detailed analysis, saved filters, unlimited active goals, and Timebook PDF and HTML export. After completed, non-sample records cover at least seven different days, you can choose to start a seven-day trial. There is no automatic charge.</p>
+          <p>Ad-enabled versions request ads only after checking adult eligibility and applicable privacy choices. An optional rewarded ad unlocks the stated single Timebook PDF, not all of Pro. Active Pro and trial users do not receive ad requests.</p>
+          <p>In purchase-enabled versions, lifetime Pro is a one-time Google Play purchase, with restoration through the same purchasing account. Features, prices and purchase availability depend on the released version and country. This page does not announce a completed production launch or availability in every country.</p>
+        </div>
+        <div class="links">
+          <a href="en-US/privacy.html" hreflang="en-US">Privacy policy</a>
+          <a class="email" href="mailto:mvpworld123@gmail.com?subject=Nowtap%20support">App support and privacy requests</a>
+        </div>
+      </section>
+
+      <section id="support" class="support" aria-labelledby="support-title">
+        <h2 id="support-title">문의 / Support</h2>
+        <p><a class="email" href="mailto:mvpworld123@gmail.com">mvpworld123@gmail.com</a></p>
+        <p>앱 버전과 발생한 상황을 알려 주세요. 비밀번호·결제 카드번호·민감한 기록을 보내지 않아도 됩니다.</p>
+        <p lang="en">Include the app version and a description of the issue. Do not send passwords, payment card numbers or sensitive records.</p>
+      </section>
+    </main>
+    <footer>Nowtap · MVP World · <a href="privacy.html">개인정보처리방침 / Privacy</a></footer>
+  </div>
+</body>
+</html>
