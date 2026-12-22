@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f8fbf9">
+  <title>급동여지도 - 모두의 화장실</title>
+  <meta name="description" content="서울·경기·인천의 화장실을 로그인 없이 찾는 Android 앱입니다. 역 안 화장실의 출구 방향과 개찰구 안팎을 비교하고, 사용 방법과 문의처를 확인하세요.">
+  <style>
+    :root{--ink:#142f36;--muted:#405c60;--teal:#006957;--line:#cdded9;--paper:#f8fbf9}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.7 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+    .wrap{width:min(66rem,90%);margin:auto}
+    a{color:var(--teal);text-decoration-thickness:.08em;text-underline-offset:.24em}
+    a:hover{text-decoration-thickness:.14em}
+    a:focus-visible{outline:3px solid #7254ad;outline-offset:4px}
+    svg{display:block;flex-shrink:0}
+    header,nav,.brand,.download,footer{display:flex;align-items:center}
+    header,footer{justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.25rem 0}
+    header{border-bottom:1px solid var(--line)}
+    .brand{gap:.65rem;font-size:1.18rem;letter-spacing:-.04em}
+    .brand span{color:var(--muted);font-size:.88rem;letter-spacing:-.02em}
+    nav{gap:1.25rem;flex-wrap:wrap;font-size:.94rem}
+    nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+    .hero{display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center;padding:clamp(2rem,5vw,4.5rem) 0}
+    h1,h2,h3,p{margin:0}
+    h1,h2,h3{line-height:1.35;letter-spacing:-.04em}
+    h1{font-size:clamp(2rem,4.3vw,3.4rem);font-weight:800;letter-spacing:-.055em}
+    .intro{margin:1.2rem 0 1.6rem;color:var(--muted);font-size:1.09rem;max-width:26rem}
+    .download{width:fit-content;max-width:100%;gap:1rem;padding:.85rem 1.3rem;border-radius:1rem;background:var(--teal);color:white;font-weight:700;text-decoration:none}
+    .download:hover{background:#004f43}
+    .map-art{width:100%;height:auto;border-radius:1.8rem}
+    .support{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.75rem,5vw,4rem);padding:2rem 0 2.2rem;border-top:1px solid var(--line);align-items:start}
+    h2{font-size:1.36rem}
+    h3{font-size:1.04rem;margin:1.25rem 0 .3rem}
+    .support p,footer{color:var(--muted)}
+    .contact{background:#e6f4ee;border-radius:1.35rem;padding:clamp(1.3rem,3vw,2rem)}
+    .contact p{margin-top:.85rem}
+    .contact a{display:inline-block;padding:.55rem 0;font-size:1.03rem;font-weight:700}
+    .contact .note{margin-top:.4rem;font-size:.9rem}
+    footer{font-size:.88rem;border-top:1px solid var(--line)}
+    @media(max-width:48rem){
+      .hero,.support{grid-template-columns:1fr}
+      .hero{gap:1.8rem}
+      h1{font-size:clamp(1.85rem,7.7vw,3rem)}
+      .intro{max-width:32rem;font-size:1rem}
+      .map-art{max-width:28rem;justify-self:center}
+      .support{padding:1.7rem 0}
+      header,footer{padding:.85rem 0;gap:.1rem 1rem}
+    }
+    @media(max-width:31rem){
+      .brand{width:100%}
+      nav{font-size:.9rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <svg aria-hidden="true" width="38" height="38" viewBox="0 0 64 64">
+          <rect width="64" height="64" rx="14" fill="#6750a4"/>
+          <path fill="#fff" d="M32 10C20 10 13 19 13 29C13 41 32 56 32 56S51 41 51 29C51 19 44 10 32 10Z"/>
+          <path fill="#6750a4" d="M24 24H40V29Q40 38 32 38Q24 38 24 29ZM27 39H37L39 43H25Z"/>
+        </svg>
+        <strong>급동여지도</strong>
+        <span>모두의 화장실</span>
+      </div>
+      <nav aria-label="앱 지원">
+        <a href="#help">이용 안내</a>
+        <a href="#contact">문의</a>
+        <a href="privacy.html">개인정보 처리방침</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <div>
+          <h1 id="intro-title">내가 나갈 출구 쪽에<br>화장실이 있을까?</h1>
+          <p class="intro">서울·경기·인천의 화장실을 지도와 목록에서 찾아보세요. 정보가 있는 역에서는 출구 방향과 층, 개찰구 안팎을 비교할 수 있어요.</p>
+          <a class="download" href="https://play.google.com/store/apps/details?id=kr.geupdung.map">Google Play에서 보기
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 16 16 4M5 4h11v11"/>
+            </svg>
+          </a>
+        </div>
+        <svg class="map-art" aria-hidden="true" viewBox="0 0 460 326" width="460" height="326">
+          <rect width="460" height="326" fill="#dceee6"/>
+          <path fill="#b6e1cf" d="M0 0H144L205 65 132 140 0 140ZM460 326H304L296 270 357 214H460Z"/>
+          <path fill="none" stroke="#9fdbdf" stroke-width="38" d="M-41 331 109 310Q151 305 163 271L205 171Q213 151 245 142L515 64"/>
+          <g fill="none" stroke="#fff" stroke-linejoin="round">
+            <path stroke-width="14" d="M61-8V123L117 179V334M-23 65H175L279 169 435 327M333-19V116L459 242M270-12V71H470M-18 261H156L279 136"/>
+            <path stroke-width="25" d="M-10 198H460M128-20 230 87V340"/>
+            <path stroke-width="6" d="M-7 113H99L172 187M55 262V334M401 64V-10M370 201V342M416 260H321L258 323"/>
+          </g>
+          <g fill="none" stroke="#694ca3" stroke-linecap="round">
+            <path d="M-10 154H95Q131 154 153 125L264-20" stroke-width="9"/>
+            <circle cx="103" cy="154" r="13" stroke-width="7" fill="white"/>
+          </g>
+          <g stroke="#007765" fill="none">
+            <path stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12" d="M103 173V226Q103 251 128 251H205Q230 251 230 226V222Q230 198 254 198H319"/>
+            <circle cx="327" cy="198" r="11" stroke-width="5" fill="white"/>
+          </g>
+          <path fill="#005f50" stroke="#fff" stroke-width="6" d="M327 184Q265 128 265 91A62 62 0 0 1 389 91Q389 128 327 184Z"/>
+          <g fill="#fff">
+            <circle cx="306" cy="71" r="8"/>
+            <circle cx="348" cy="71" r="8"/>
+            <path d="M292 104V89Q292 83 298 83H314Q320 83 320 89V104H315V124H308V104H304V124H297V104ZM341 83H355L365 110H356V124H350V110H346V124H340V110H331Z"/>
+            <rect x="326" y="61" width="2" height="64" rx="1"/>
+          </g>
+          <g transform="translate(50 46)">
+            <rect width="65" height="65" rx="15" fill="#ffda75"/>
+            <path d="M18 47 47 18M21 18H47V44" stroke="#253838" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </g>
+        </svg>
+      </section>
+      <div class="support">
+        <section id="help" aria-labelledby="help-title">
+          <h2 id="help-title">이용 안내</h2>
+          <h3>위치 권한 없이도 찾을 수 있나요?</h3>
+          <p>네. 로그인 없이 역이나 건물 이름으로 검색할 수 있어요. 위치를 허용하면 내 주변 화장실까지의 직선거리도 볼 수 있어요.</p>
+          <h3>역 안에서는 어떻게 찾아가나요?</h3>
+          <p>이용할 노선과 출구를 고르고 개찰구를 통과해야 하는지 확인하세요. 실제 걷는 거리와 개방 여부는 달라질 수 있으니 현장 표지도 살펴보세요.</p>
+        </section>
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">문의와 정보 수정</h2>
+          <p>위치나 운영시간이 다르면 시설 이름과 달라진 내용을 알려주세요. 앱 사용 중 불편한 점도 보내실 수 있어요.</p>
+          <a href="mailto:mvpworld123@gmail.com">mvpworld123@gmail.com</a>
+          <p class="note">현재 위치, 출입 비밀번호, 다른 사람의 개인정보는 보내지 마세요.</p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <p>개발자 Jong_won Lee · 공공데이터를 활용한 민간 서비스입니다.</p>
+      <a href="privacy.html">개인정보 처리방침</a>
+    </footer>
+  </div>
+</body>
+</html>
